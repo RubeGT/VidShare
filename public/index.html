@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VidShare - Home</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="username-modal" class="modal-overlay">
+    <div class="modal">
+      <h2>Welcome to VidShare</h2>
+      <p>Choose a username to get started. No password required — it's saved locally in your browser.</p>
+      <form id="username-form">
+        <input type="text" id="username-input" placeholder="Enter your username" required minlength="2" maxlength="32" autocomplete="off">
+        <button type="submit">Continue</button>
+      </form>
+    </div>
+  </div>
+
+  <nav>
+    <a href="/" class="logo">VidShare</a>
+    <div class="nav-links">
+      <a href="/" class="active">Home</a>
+      <a href="/upload">Upload</a>
+      <span id="current-username" class="username-display"></span>
+    </div>
+  </nav>
+
+  <main>
+    <div id="video-grid-container">
+      <div class="video-grid" id="video-grid"></div>
+      <div id="empty-state" class="empty-state hidden">
+        <h2>No videos yet</h2>
+        <p>Be the first to upload a video!</p>
+        <a href="/upload">Upload Video</a>
+      </div>
+      <div id="loading">Loading...</div>
+    </div>
+  </main>
+
+  <script src="/js/auth.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
